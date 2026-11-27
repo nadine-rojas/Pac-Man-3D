@@ -1,0 +1,6 @@
+{
+  "name": "Pac-Man 3D Arcade",
+  "description": "Juego clásico de Pac-Man en 3D construido con Three.js, IA auténtica de los 4 fantasmas, audio procedural Web Audio API y tabla de clasificación global con Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
